@@ -68,7 +68,7 @@ myhome.sh3d  ──parse──>  furniture list + walls + lights
 ```
 floor3d-toolkit/
 ├── README.md                  # 한·영 (kr_component_kit 톤)
-├── LICENSE                    # MIT
+├── LICENSE                    # RSAL-1.0
 ├── PLAN.md
 ├── CLAUDE.md
 ├── .gitignore

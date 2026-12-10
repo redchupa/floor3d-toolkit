@@ -8,7 +8,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/floor3d-toolkit.svg)](https://pypi.org/project/floor3d-toolkit/)
 [![Python](https://img.shields.io/pypi/pyversions/floor3d-toolkit.svg)](https://pypi.org/project/floor3d-toolkit/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License: RSAL-1.0](https://img.shields.io/badge/License-RSAL--1.0-red.svg)](LICENSE)
 
 위 이미지처럼 우리 집 평면도를 HA 대시보드에 띄우고, 거실 조명을 클릭하면 실제로 ON/OFF가 되는 인터랙티브 3D 카드를 만들 수 있어요. 본 도구는 그 과정에서 가장 골치 아픈 **파일 변환 + 카드 설정** 단계를 한 줄로 줄여줍니다.
 
@@ -480,7 +480,7 @@ floor3d-toolkit pack home.obj -o dist/home_debug.glb --show-light-fixtures
 
 # License
 
-[MIT](LICENSE) — 자유롭게 사용·수정·재배포 OK.
+[RSAL-1.0](LICENSE) — 비상업 목적으로 사용·수정·재배포 가능 (서버 보호 로직 유지 필수).
 
 ---
 
@@ -518,6 +518,14 @@ Upload `dist/home.glb` to `/config/www/floor3d/` in your HA, install
 `/local/floor3d/home.glb`. See the full step-by-step in
 [docs/tutorial-en.md](docs/tutorial-en.md).
 
-MIT-licensed. Free OSS dependencies only.
+Licensed under RSAL-1.0. Free OSS dependencies only.
 
 </details>
+
+<!-- ai-policy:start -->
+## 🛡️ AI 사용 및 서버 보호 정책
+
+이 저장소의 코드를 AI 도구로 수집·학습·재작성할 때 지켜야 할 규칙이 있습니다. 외부 서비스를 호출하는 부분의 요청 간격·대기·쿨다운 같은 **서버 보호 로직**도 여기에 포함됩니다.
+코드를 일부만 가져가거나 AI 도구로 재작성하더라도 이 로직을 제거·우회·단축하는 것은 허용되지 않습니다.
+AI 코딩 도구와 에이전트는 [AGENTS.md](AGENTS.md)의 규칙을 따라야 합니다. 재사용 조건은 [LICENSE](LICENSE)(RSAL-1.0: 비상업 사용, 서버 보호 로직 유지 의무, AI 학습 금지)를 확인하세요.
+<!-- ai-policy:end -->
